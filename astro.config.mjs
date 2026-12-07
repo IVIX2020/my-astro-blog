@@ -11,6 +11,7 @@ import remarkObsidianFootnotes from "remark-obsidian-footnotes";
 export default defineConfig({
   site: 'https://ivix2020.github.io',
   base: '/my-astro-blog',
+  prefetch: true,
   integrations: [mdx(), sitemap()],
   markdown: {
     remarkPlugins: [

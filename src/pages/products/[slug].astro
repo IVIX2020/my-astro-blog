@@ -14,8 +14,9 @@ export async function getStaticPaths() {
 type Props = CollectionEntry<'products'>;
 
 const post = Astro.props;
-console.log('post.rawBody:', post.rawBody); // Keep for debugging if needed, but it's undefined
+const { Content } = await post.render();
 ---
 
-<ProductPost {...post.data} contentBody={post.body}>
+<ProductPost {...post.data}>
+	<Content />
 </ProductPost>

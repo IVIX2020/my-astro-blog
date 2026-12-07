@@ -13,11 +13,11 @@ import HeaderLink from './HeaderLink.astro';
 			<HeaderLink href="/my-astro-blog/products">*成果物(工事中)</HeaderLink>
 		</div>
 		<div class="social-links">
-			<a href="https://bsky.app/profile/1610frms.bsky.social" target="_blank">
+			<a href="https://bsky.app/profile/1610frms.bsky.social" target="_blank" rel="noopener noreferrer">
 				<span class="sr-only">Follow me on Bluesky</span>
 				bluesky
 			</a>
-			<a href="https://ivix2020.github.io" target="_blank">雑想</a>
+			<a href="https://ivix2020.github.io" target="_blank" rel="noopener noreferrer">雑想</a>
 		</div>
 	</nav>
 </header>
@@ -44,7 +44,7 @@ import HeaderLink from './HeaderLink.astro';
 	}
 	nav a {
 		padding: 1em 0.5em;
-		color: var(--black);
+		color: rgb(var(--black));
 		border-bottom: 4px solid transparent;
 		text-decoration: none;
 	}

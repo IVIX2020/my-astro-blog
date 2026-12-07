@@ -11,4 +11,4 @@ banner: ./pain-pong-game-screenshot.png
 Unityで作成したブラウザで遊べるシンプルなポンゲームです。
 画像または下のリンクをクリックするとゲームが始まります。
 
-<a href="/pain-pong/">▶ ゲームをプレイする</a>
+<a href="/my-astro-blog/pain-pong/">▶ ゲームをプレイする</a>

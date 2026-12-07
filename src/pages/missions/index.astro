@@ -2,7 +2,6 @@
 import { getCollection } from 'astro:content';
 import BaseHead from '../../components/BaseHead.astro';
 import Footer from '../../components/Footer.astro';
-import FormattedDate from '../../components/FormattedDate.astro';
 import Header from '../../components/Header.astro';
 import ProgressGauge from '../../components/ProgressGauge.astro';
 import { SITE_TITLE } from '../../consts';
@@ -60,7 +59,7 @@ const pageTitle = `${SITE_TITLE} / A Mission a Month`;
 				padding: 1rem 1.1rem 1.2rem;
 			}
 			.card:hover { transform: translateY(-2px); box-shadow: var(--box-shadow); }
-			.card:hover .title { color: rgb(var(--accent)); }
+			.card:hover .title { color: var(--accent); }
 
 			.card-body { flex: 1; min-width: 0; }
 

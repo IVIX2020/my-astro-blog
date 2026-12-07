@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 320" width="600" height="320" role="img" aria-label="部屋に渡した紐に掛かる着物と、落ちずに舞う羽根、バローロの最後の一杯">
+  <defs>
+    <filter id="ink1" x="-4%" y="-4%" width="108%" height="108%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.032" numOctaves="3" seed="11" result="n" />
+      <feDisplacementMap in="SourceGraphic" in2="n" scale="1.4" xChannelSelector="R" yChannelSelector="G" />
+    </filter>
+    <pattern id="shoji-hatch" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(35)">
+      <line x1="0" y1="0" x2="0" y2="5" stroke="#151515" stroke-width="0.55" />
+    </pattern>
+    <pattern id="kimono-stripe" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(-12)">
+      <line x1="0" y1="0" x2="0" y2="6" stroke="#151515" stroke-width="1.1" />
+      <line x1="3" y1="0" x2="3" y2="6" stroke="#151515" stroke-width="0.4" />
+    </pattern>
+    <pattern id="kimono-dot" width="8" height="8" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="0.9" fill="#faf8f4" />
+      <circle cx="6" cy="6" r="0.7" fill="#faf8f4" />
+    </pattern>
+    <pattern id="kimono-wave" width="12" height="8" patternUnits="userSpaceOnUse">
+      <path d="M0,6 Q3,1 6,6 T12,6" fill="none" stroke="#151515" stroke-width="0.7" />
+    </pattern>
+  </defs>
+
+  <rect x="0" y="0" width="600" height="320" fill="#faf8f4" />
+
+  <g filter="url(#ink1)" fill="none" stroke="#151515" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Back shoji / fusuma grid -->
+    <path d="M 32 22 L 568 22 M 32 252 L 568 252" stroke-width="0.8" opacity="0.5" />
+    <path d="M 68 22 L 68 252 M 168 22 L 168 252 M 268 22 L 268 252 M 368 22 L 368 252 M 468 22 L 468 252" stroke-width="0.5" opacity="0.32" />
+    <path d="M 32 82 L 568 82 M 32 142 L 568 142 M 32 202 L 568 202" stroke-width="0.45" opacity="0.25" />
+
+    <!-- Hanging cord -->
+    <path d="M 24 54 Q 290 88 576 46" stroke-width="1.5" />
+    <path d="M 24 62 Q 305 98 576 58" stroke-width="0.8" opacity="0.65" />
+
+    <!-- Kimono 1 -->
+    <path d="M 52 59 C 72 62, 118 66, 144 68 L 154 224 C 122 232, 74 228, 46 218 Z" fill="#151515" stroke="#151515" stroke-width="1.3" />
+    <path d="M 52 59 C 72 62, 118 66, 144 68 L 154 224 C 122 232, 74 228, 46 218 Z" fill="url(#kimono-dot)" stroke="none" opacity="0.7" />
+    <path d="M 78 68 C 76 118, 72 172, 68 222 M 114 72 C 116 124, 120 176, 124 226" stroke="#faf8f4" stroke-width="0.9" opacity="0.7" />
+    <path d="M 144 68 C 156 70, 166 74, 170 86 L 176 154 C 166 160, 158 160, 150 156" fill="#151515" stroke="#151515" stroke-width="1.1" />
+
+    <!-- Kimono 2 -->
+    <path d="M 164 70 C 194 74, 240 76, 272 76 L 266 236 C 228 242, 184 238, 158 228 Z" fill="#faf8f4" stroke="#151515" stroke-width="1.5" />
+    <path d="M 164 70 C 194 74, 240 76, 272 76 L 266 236 C 228 242, 184 238, 158 228 Z" fill="url(#kimono-stripe)" stroke="none" opacity="0.45" />
+    <path d="M 234 76 L 272 76 L 266 236 L 230 238 Z" fill="url(#shoji-hatch)" stroke="none" />
+    <path d="M 176 212 C 192 198, 206 190, 224 184 M 198 196 C 204 206, 212 214, 220 220" stroke-width="1.2" />
+    <circle cx="190" cy="196" r="4" fill="#faf8f4" stroke-width="1.1" />
+    <circle cx="212" cy="186" r="3.5" fill="#151515" stroke="none" />
+    <circle cx="222" cy="212" r="4.5" fill="#faf8f4" stroke-width="1.1" />
+    <path d="M 206 74 L 218 118 L 232 76" stroke-width="1.4" fill="#faf8f4" />
+
+    <!-- Kimono 3 -->
+    <path d="M 284 76 C 314 76, 356 74, 386 70 L 392 222 C 354 228, 314 228, 280 222 Z" fill="#faf8f4" stroke="#151515" stroke-width="1.35" />
+    <path d="M 284 136 L 389 132 L 392 222 C 354 228, 314 228, 280 222 Z" fill="url(#kimono-wave)" stroke="none" opacity="0.7" />
+    <path d="M 316 76 C 314 128, 312 178, 310 225 M 354 74 C 356 126, 358 176, 360 225" stroke-width="0.7" opacity="0.55" />
+
+    <!-- Floating shuttlecock -->
+    <g transform="translate(454, 108) rotate(-24)">
+      <path d="M 0 0 C -14 -16, -24 -36, -16 -50 C -6 -40, -2 -20, 0 0 Z" fill="#faf8f4" stroke="#151515" stroke-width="1.35" />
+      <path d="M 0 0 C -4 -20, -2 -44, 6 -54 C 12 -40, 8 -20, 0 0 Z" fill="#151515" stroke="#151515" stroke-width="1.0" />
+      <path d="M 0 0 C 12 -14, 24 -30, 26 -44 C 16 -36, 8 -18, 0 0 Z" fill="#faf8f4" stroke="#151515" stroke-width="1.3" />
+      <path d="M -14 -44 C -10 -28, -5 -14, 0 0 M 22 -38 C 14 -24, 6 -12, 0 0" stroke-width="0.7" />
+      <circle cx="0" cy="6" r="7.5" fill="#151515" stroke="none" />
+      <path d="M -3 3 C -1 1, 2 1, 3 3" stroke="#faf8f4" stroke-width="1.1" />
+    </g>
+    <path d="M 366 156 C 398 118, 424 106, 444 108" stroke-width="0.7" stroke-dasharray="4 6 12 6" opacity="0.55" />
+    <path d="M 468 112 C 498 122, 526 144, 548 176" stroke-width="0.6" stroke-dasharray="3 7" opacity="0.4" />
+
+    <!-- Foreground table edge & Barolo glass -->
+    <path d="M 320 264 Q 445 260 578 265" stroke-width="1.4" />
+    <path d="M 462 288 C 430 291, 404 295, 412 301 C 438 306, 492 305, 514 298 C 520 294, 502 288, 462 288 Z" fill="url(#shoji-hatch)" stroke="none" />
+    <path d="M 464 196 C 460 222, 468 242, 488 244 C 508 242, 516 222, 512 196" fill="#faf8f4" stroke="#151515" stroke-width="1.45" />
+    <ellipse cx="488" cy="196" rx="24" ry="5.5" fill="#faf8f4" stroke="#151515" stroke-width="1.25" />
+    <path d="M 467 224 C 470 237, 478 243, 488 243 C 498 243, 506 237, 509 224 C 498 228, 478 228, 467 224 Z" fill="#151515" stroke="none" />
+    <ellipse cx="488" cy="224" rx="21" ry="4" fill="#151515" stroke="none" />
+    <path d="M 474 224 C 480 222, 488 222, 494 223" stroke="#faf8f4" stroke-width="1.0" />
+    <path d="M 470 204 C 469 212, 470 218, 472 222" stroke="#151515" stroke-width="0.6" opacity="0.5" />
+    <path d="M 488 244 L 488 290" stroke-width="1.6" />
+    <ellipse cx="488" cy="292" rx="20" ry="5" fill="#faf8f4" stroke="#151515" stroke-width="1.35" />
+    <path d="M 474 293 C 482 296, 494 296, 502 293" stroke-width="0.8" />
+  </g>
+</svg>

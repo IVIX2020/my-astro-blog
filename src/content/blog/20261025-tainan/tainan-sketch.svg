@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 320" width="600" height="320" role="img" aria-label="安平樹屋のレンガ倉庫を覆うガジュマルの気根と、枝の上の台湾リス">
+  <defs>
+    <filter id="ink2" x="-4%" y="-4%" width="108%" height="108%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.036" numOctaves="3" seed="29" result="n" />
+      <feDisplacementMap in="SourceGraphic" in2="n" scale="1.6" xChannelSelector="R" yChannelSelector="G" />
+    </filter>
+    <pattern id="brick-hatch" width="16" height="10" patternUnits="userSpaceOnUse">
+      <path d="M0,5 L16,5 M8,0 L8,5 M0,10 L16,10 M16,5 L16,10 M0,5 L0,10" stroke="#151515" stroke-width="0.6" opacity="0.65" />
+    </pattern>
+    <pattern id="deep-shadow" width="4" height="4" patternUnits="userSpaceOnUse" patternTransform="rotate(42)">
+      <line x1="0" y1="0" x2="0" y2="4" stroke="#151515" stroke-width="0.9" />
+    </pattern>
+  </defs>
+
+  <rect x="0" y="0" width="600" height="320" fill="#faf8f4" />
+
+  <g filter="url(#ink2)" fill="none" stroke="#151515" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Old brick warehouse wall -->
+    <path d="M 38 42 L 420 56 L 420 278 L 38 286 Z" fill="url(#brick-hatch)" stroke="#151515" stroke-width="1.4" />
+    <path d="M 38 42 L 106 44 L 118 34 L 166 36 L 178 48 L 284 52 L 298 40 L 348 44 L 360 54 L 420 56" fill="#faf8f4" stroke="#151515" stroke-width="1.6" />
+
+    <!-- Arched warehouse doorway -->
+    <path d="M 156 282 L 156 154 C 156 112, 238 112, 238 154 L 238 281 Z" fill="#151515" stroke="#151515" stroke-width="1.8" />
+    <path d="M 146 154 C 146 98, 248 98, 248 154" stroke-width="1.2" />
+    <path d="M 156 132 L 148 128 M 170 118 L 164 110 M 197 110 L 197 100 M 224 118 L 230 110 M 238 132 L 246 128" stroke-width="0.9" />
+    <path d="M 184 281 L 186 186 C 186 168, 212 168, 212 186 L 214 281 Z" fill="#faf8f4" stroke="none" />
+    <path d="M 184 281 L 186 186 C 186 168, 212 168, 212 186 L 214 281" stroke="#151515" stroke-width="0.9" />
+
+    <!-- Second smaller broken window -->
+    <rect x="292" y="138" width="54" height="72" fill="#151515" stroke="#151515" stroke-width="1.4" />
+    <path d="M 292 162 L 346 162 M 319 138 L 319 210" stroke="#faf8f4" stroke-width="1.2" />
+
+    <!-- Banyan Tree canopy -->
+    <path d="M 22 72 C 42 22, 118 10, 178 24 C 228 8, 314 14, 368 38 C 414 22, 476 34, 514 66 C 546 78, 566 106, 558 132" stroke-width="1.6" fill="#faf8f4" />
+    <path d="M 36 52 C 66 30, 110 28, 146 38 M 198 28 C 242 20, 294 24, 336 40 M 388 42 C 430 38, 474 48, 506 72" stroke-width="1.1" />
+    <path d="M 46 68 C 72 48, 118 46, 148 64 C 122 78, 76 80, 46 68 Z" fill="#151515" stroke="none" />
+    <path d="M 226 42 C 266 32, 316 38, 344 58 C 308 70, 258 66, 226 42 Z" fill="#151515" stroke="none" />
+
+    <!-- Cascading aerial roots -->
+    <path d="M 96 62 C 88 118, 94 176, 76 236 C 68 258, 52 274, 38 288
+             L 64 288 C 82 268, 96 248, 104 222 C 118 172, 114 118, 120 64 Z"
+          fill="#151515" stroke="none" />
+    <path d="M 102 74 C 98 128, 102 182, 86 240 M 112 86 C 110 134, 106 186, 94 238" stroke="#faf8f4" stroke-width="0.95" opacity="0.75" />
+
+    <path d="M 128 66 C 138 112, 152 146, 154 202 C 155 234, 148 262, 138 286" stroke-width="3.6" />
+    <path d="M 142 64 C 164 98, 198 114, 232 132 C 254 144, 266 178, 264 228 C 262 254, 270 272, 282 284" stroke-width="3.2" />
+    <path d="M 164 62 C 176 96, 180 124, 174 166 C 170 198, 176 238, 172 282" stroke-width="1.5" />
+    <path d="M 244 60 C 248 106, 238 148, 246 196 C 252 232, 244 260, 238 282" stroke-width="2.6" />
+    <path d="M 188 64 C 186 108, 192 146, 188 188 M 206 62 C 210 104, 204 148, 208 196 M 224 64 C 222 98, 228 134, 224 168" stroke-width="0.9" />
+    <path d="M 274 64 C 276 116, 270 168, 276 226 M 332 66 C 328 114, 336 164, 330 220 M 364 68 C 368 122, 358 178, 366 248" stroke-width="1.2" />
+    <path d="M 268 112 C 296 142, 326 174, 354 218 C 368 240, 384 264, 404 282" stroke-width="2.8" />
+
+    <!-- Foreground branch -->
+    <path d="M 582 246 C 534 224, 488 214, 444 218 C 424 220, 408 226, 396 232
+             C 412 229, 428 226, 448 226 C 492 226, 536 238, 582 262 Z"
+          fill="#151515" stroke="none" />
+    <path d="M 426 220 C 412 204, 412 188, 426 184 C 436 194, 436 208, 426 220 Z" fill="#faf8f4" stroke="#151515" stroke-width="1.2" />
+    <path d="M 544 234 C 556 218, 572 214, 580 224 C 570 236, 556 238, 544 234 Z" fill="#151515" stroke="none" />
+
+    <!-- Formosan Squirrel -->
+    <g transform="translate(476, 198)">
+      <path d="M 22 14 C 38 6, 46 -14, 38 -30 C 32 -42, 18 -40, 14 -28 C 12 -18, 20 -10, 18 4 Z" fill="#151515" stroke="none" />
+      <path d="M 38 -24 L 46 -28 M 42 -12 L 50 -14 M 36 -34 L 42 -40 M 24 -38 L 26 -46" stroke="#151515" stroke-width="0.9" />
+      <path d="M -8 18 C -10 2, 2 -12, 16 -6 C 26 -2, 28 10, 22 18 C 12 22, 0 22, -8 18 Z" fill="#faf8f4" stroke="#151515" stroke-width="1.6" />
+      <path d="M 8 -6 C 22 -4, 26 8, 20 17 C 14 14, 12 4, 8 -6 Z" fill="url(#deep-shadow)" stroke="none" />
+      <path d="M -6 2 C -14 -4, -20 -12, -14 -20 C -8 -24, 2 -22, 6 -14 C 8 -8, 4 -2, -6 2 Z" fill="#faf8f4" stroke="#151515" stroke-width="1.5" />
+      <path d="M -4 -20 C -2 -28, 4 -28, 4 -19" fill="#151515" stroke="#151515" stroke-width="1.1" />
+      <circle cx="-11" cy="-14" r="2.2" fill="#151515" stroke="none" />
+      <circle cx="-11.6" cy="-14.6" r="0.7" fill="#faf8f4" stroke="none" />
+      <circle cx="-17" cy="-11" r="1.3" fill="#151515" stroke="none" />
+      <path d="M -10 6 C -16 8, -18 12, -13 14" stroke-width="1.4" />
+    </g>
+
+    <path d="M 24 286 Q 220 282 438 284" stroke-width="1.3" />
+    <path d="M 48 292 L 154 290 M 266 292 L 382 290" stroke-width="0.65" opacity="0.55" />
+  </g>
+</svg>
